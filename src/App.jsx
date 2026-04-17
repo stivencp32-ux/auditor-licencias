@@ -305,7 +305,7 @@ export default function App() {
         {/* Footer */}
         <footer className={`mt-auto py-8 text-center border-t border-transparent ${themeClasses.textMuted}`}>
           <div className="flex items-center justify-center gap-2 text-sm">
-            <span>App creada por mí</span>
+            <span>App creada por Stiven Cuevas</span>
             <Heart size={14} className="text-rose-500 fill-rose-500" />
             <span>• 2024</span>
           </div>
